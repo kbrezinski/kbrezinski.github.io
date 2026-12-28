@@ -1,14 +1,134 @@
-/* Page layouts for Publications, Tools and Students (Minimal Mistakes theme). */
+/* Overrides and page layouts for the Minimal Mistakes theme. */
 
 /* Keep every page lined up, whether or not it needs a scrollbar */
 html { scrollbar-gutter: stable; }
+
+/* Text size: the theme grows to 22px on wide screens */
+@media (min-width: 48em) {
+  html { font-size: 17px; }
+}
+.sidebar .author__bio,
+.sidebar .author__bio p,
+.sidebar .author__urls,
+.sidebar .author__urls a,
+.page__content .btn { font-size: 15px; }
+.page__content .notice--info { font-size: 15px !important; }
+.page__footer-copyright { font-size: 14px; }
+.page__title { font-size: 30px; }
+.page__content h2 { font-size: 22px; line-height: 1.3; }
+
+/* The theme's sidebar is only 200px wide in this range */
+@media (min-width: 64em) and (max-width: 79.99em) {
+  .sidebar .author__bio,
+  .sidebar .author__bio p,
+  .sidebar .author__urls,
+  .sidebar .author__urls a { font-size: 13px; }
+}
+/* Sidebar roles: bold title with the organization underneath, aligned after the emoji */
+.sidebar { opacity: 1; }
+.sidebar .author__name { color: #1f2529; font-size: 19px; }
+.sidebar .author__bio p { margin: 0 0 12px; padding-left: 1.75em; text-indent: -1.75em; color: #4f565b; line-height: 1.4; }
+.sidebar .author__bio strong { color: #1f2529; }
+
+/* Small sidebar headers */
+.author__label { margin: 20px 0 8px; color: #5f666b; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.3; text-transform: uppercase; }
+.sidebar .author__bio { margin-bottom: 0; }
+@media (max-width: 63.99em) {
+  .author__label { margin: 12px 0 6px; }
+  .author__label--links { display: none; } /* the links sit behind the Follow button here */
+}
+
+/* Sidebar resume buttons */
+.author__resumes { display: flex; flex-direction: column; gap: 6px; max-width: 220px; }
+.sidebar .author__resumes .btn { margin: 0; padding: 7px 12px; color: #fff; font-size: 14px; text-align: left; }
+@media (max-width: 63.99em) {
+  .sidebar .author__bio p { margin-bottom: 6px; }
+}
+.sidebar .author__urls .label { white-space: normal; overflow-wrap: anywhere; }
+
+/* Desktop: a compact sidebar that is always fully visible, with no scrollbar of its own */
+@media (min-width: 64em) {
+  .sidebar.sticky { max-height: none; overflow: visible; }
+  .sidebar .h-card { position: relative; }
+  .sidebar .author__avatar { position: absolute; top: 0; left: 0; width: 72px; }
+  .sidebar .author__avatar img { display: block; box-sizing: border-box; width: 72px; height: 72px; padding: 3px; }
+  .sidebar .author__name { display: flex; align-items: center; min-height: 72px; margin: 0 0 10px; padding-left: 84px; line-height: 1.25; }
+  .sidebar .author__bio { margin-top: 0; }
+  .sidebar .author__bio p { margin-bottom: 7px; line-height: 1.35; }
+  .author__label { margin: 13px 0 6px; }
+  .author__resumes { gap: 4px; }
+  .sidebar .author__resumes .btn { padding: 5px 12px; line-height: 1.3; }
+  .sidebar .author__urls li { line-height: 1.4; }
+  .sidebar .author__urls a { margin: 0; padding: 1px 0; font-size: 14px; }
+}
+@media (min-width: 64em) and (max-width: 79.99em) {
+  .sidebar .author__name { font-size: 17px; }
+  .sidebar .author__resumes .btn { padding: 5px 8px; font-size: 12px; white-space: nowrap; }
+  .sidebar .author__urls a { font-size: 12px; }
+  .sidebar .author__urls .label { padding-inline-start: 3px; }
+}
+/* More breathing room when the window is tall enough */
+@media (min-width: 64em) and (min-height: 760px) {
+  .sidebar .author__bio p { margin-bottom: 12px; }
+  .author__label { margin: 20px 0 8px; }
+  .author__resumes { gap: 6px; }
+  .sidebar .author__urls a { padding: 3px 0; }
+}
+/* Tighter on short laptop windows */
+@media (min-width: 64em) and (max-height: 689px) {
+  .sidebar .author__avatar,
+  .sidebar .author__avatar img { width: 56px; }
+  .sidebar .author__avatar img { height: 56px; }
+  .sidebar .author__name { min-height: 56px; margin-bottom: 6px; padding-left: 68px; }
+  .sidebar .author__bio p { margin-bottom: 5px; }
+  .author__label { margin: 9px 0 4px; }
+  .author__resumes { gap: 3px; }
+  .sidebar .author__resumes .btn { padding-block: 4px; }
+}
+/* Very short windows: links in two columns so they still fit */
+@media (min-width: 64em) and (max-height: 639px) {
+  .sidebar .author__urls { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 4px; }
+  .sidebar .author__urls li:nth-child(-n + 2) { grid-column: 1 / -1; }
+  .sidebar .author__urls li:nth-child(n + 3) .label { white-space: nowrap; }
+}
+@media (min-width: 80em) and (max-height: 639px) {
+  .sidebar .author__urls { column-gap: 16px; }
+}
+/* Too short to fit: let the sidebar move with the page instead of cutting it off */
+@media (min-width: 64em) and (max-height: 579px) {
+  .sidebar.sticky { position: static; }
+}
+
+/* About: experience timeline */
+.job { display: grid; grid-template-columns: 56px minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 18px; position: relative; padding-bottom: 28px; }
+.job > * { grid-column: 2; }
+.job__logo {
+  grid-column: 1; grid-row: 1 / 4; box-sizing: border-box; width: 56px; height: 56px; padding: 6px;
+  position: relative; z-index: 1; object-fit: contain;
+  background: #fff; border: 2px solid #d5dadd; border-radius: 12px;
+}
+.job:not(:last-child)::before { content: ""; position: absolute; left: 27px; top: 0; bottom: 0; width: 2px; background: #d5dadd; }
+.page__content .job__title { margin: 0; font-size: 18px; line-height: 1.35; }
+.job__when { color: #5f666b; font-size: 15px; line-height: 1.4; }
+.job__when strong { color: #3d4144; }
+.page__content .job p { margin: 6px 0 0; font-size: 16px; line-height: 1.5; }
+
+@media (min-width: 48em) {
+  .job { grid-template-columns: 165px 56px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 22px; }
+  .job > * { grid-column: 3; }
+  .job__logo { grid-column: 2; grid-row: 1 / 3; }
+  .job__when { grid-column: 1; grid-row: 1 / 3; padding-top: 3px; text-align: right; }
+  .job__when strong, .job__when span { display: block; }
+  .job__when .job__comma { display: none; }
+  .job:not(:last-child)::before { left: 214px; }
+}
 
 /* Publications */
 .pub-tabs { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 1.5em 0 0; border-bottom: 1px solid #d5dadd; }
 .pub-tabs[hidden], .pub-group[hidden] { display: none; }
 .pub-tab {
   min-height: 44px; margin-bottom: -1px; padding: 0; border: 0; border-bottom: 3px solid transparent;
-  background: none; color: #5f666b; font: inherit; font-size: 16px; cursor: pointer;
+  background: none; color: #5f666b; font: inherit; font-size: 15px; cursor: pointer;
 }
 .pub-tab:hover { color: #3d4144; }
 .pub-tab[aria-pressed="true"] { border-bottom-color: #2f7d95; color: #1f6478; }
@@ -20,8 +140,8 @@ h2 + .pub { padding-top: 4px; border-top: 0; }
   border: 1px solid #e3e6e8; border-radius: 4px; object-fit: contain;
 }
 .pub__body { flex: 1 1 280px; min-width: 0; }
-.page__content .pub__title { margin: 0 0 4px; font-size: 20px; line-height: 1.35; }
-.pub__authors, .pub__venue { font-size: 16px; line-height: 1.45; }
+.page__content .pub__title { margin: 0 0 4px; font-size: 18px; line-height: 1.35; }
+.pub__authors, .pub__venue { font-size: 15px; line-height: 1.45; }
 .pub__venue { color: #5f666b; }
 .pub__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .pub__links .btn { margin: 0; }
@@ -31,10 +151,10 @@ h2 + .pub { padding-top: 4px; border-top: 0; }
 .tool:first-of-type { padding-top: 8px; border-top: 0; }
 .tool__logo { flex: 0 1 260px; min-width: 0; }
 .tool__logo img { display: block; width: 100%; height: auto; }
-.tool__logo--named { display: flex; align-items: center; gap: 12px; color: #16243b; font-size: 27px; font-weight: bold; line-height: 1.1; }
+.tool__logo--named { display: flex; align-items: center; gap: 12px; color: #16243b; font-size: 24px; font-weight: bold; line-height: 1.1; }
 .tool__logo--named img { flex: none; width: 46px; }
 .tool__body { flex: 1 1 320px; min-width: 0; }
-.page__content .tool__body p { margin: 0 0 14px; font-size: 18px; line-height: 1.5; }
+.page__content .tool__body p { margin: 0 0 12px; font-size: 16px; line-height: 1.5; }
 .page__content .tool__body p:last-child { margin: 0; }
 .tool__body .btn { margin: 0; }
 

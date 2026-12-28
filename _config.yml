@@ -68,10 +68,22 @@ plugins:
 author:
   name   : "Kenneth Brezinski"
   avatar : "/assets/images/Brezinski, Kenneth,Photo ID.png"
-  bio    : | 
-    ⚡ Electrical Engineer @ WSP<br>
-    🤖 Cyber Security AI Researcher @ University of Manitoba<br>
-    📊 Financial Planning Student @ FP Canada
+  bio    : |
+    ⚡ **Electrical Engineer**<br>@ WSP
+
+    🤖 **Cyber Security AI Researcher**<br>@ University of Manitoba
+
+    📊 **Financial Planning Student**<br>@ FP Canada
+
+    <div class="author__label">Resumes</div>
+
+    <div class="author__resumes">
+    <a href="/assets/Documents/KBrezinski-CV-academic.pdf" class="btn btn--info" target="_blank" rel="noopener noreferrer">🎓 Academic CV</a>
+    <a href="/assets/Documents/KBrezinski-CV-controls.pdf" class="btn btn--primary" target="_blank" rel="noopener noreferrer">💻 Controls Resume</a>
+    <a href="/assets/Documents/KBrezinski-CV-env.pdf" class="btn btn--success" target="_blank" rel="noopener noreferrer">🌱 Environmental Resume</a>
+    </div>
+
+    <div class="author__label author__label--links">Links</div>
   links:
     - label: "Vancouver, BC"
       icon: "fas fa-fw fa-map-marker-alt"
