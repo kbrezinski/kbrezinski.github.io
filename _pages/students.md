@@ -1,6 +1,6 @@
 ---
 permalink: /students/
-title: null
+title: "Students"
 layout: single
 classes: wide
 header:
