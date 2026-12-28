@@ -1,0 +1,14 @@
+{% assign pub = page[include.id] | first %}
+<article class="pub" id="{{ include.title | slugify }}">
+  <img class="pub__image" src="{{ pub.image_path | relative_url }}" alt="Figure from {{ include.title | escape }}" loading="lazy">
+  <div class="pub__body">
+    <h3 class="pub__title">{{ include.title }}</h3>
+    <div class="pub__authors">{{ pub.title }}</div>
+    <div class="pub__venue">{{ pub.excerpt }}</div>
+    <div class="pub__links">
+      {% if pub.url %}<a href="{{ pub.url | relative_url }}" class="btn {{ pub.btn_class }}" target="_blank" rel="noopener noreferrer">{{ pub.btn_label }}</a>{% endif %}
+      {% if pub.url2 %}<a href="{{ pub.url2 | relative_url }}" class="btn {{ pub.btn_class2 }}" target="_blank" rel="noopener noreferrer">{{ pub.btn_label2 }}</a>{% endif %}
+      {% if pub.url3 %}<a href="{{ pub.url3 | relative_url }}" class="btn {{ pub.btn_class3 }}" target="_blank" rel="noopener noreferrer">{{ pub.btn_label3 }}</a>{% endif %}
+    </div>
+  </div>
+</article>

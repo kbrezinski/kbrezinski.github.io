@@ -1,0 +1,45 @@
+/* Page layouts for Publications, Tools and Students (Minimal Mistakes theme). */
+
+/* Keep every page lined up, whether or not it needs a scrollbar */
+html { scrollbar-gutter: stable; }
+
+/* Publications */
+.pub-tabs { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 1.5em 0 0; border-bottom: 1px solid #d5dadd; }
+.pub-tabs[hidden], .pub-group[hidden] { display: none; }
+.pub-tab {
+  min-height: 44px; margin-bottom: -1px; padding: 0; border: 0; border-bottom: 3px solid transparent;
+  background: none; color: #5f666b; font: inherit; font-size: 16px; cursor: pointer;
+}
+.pub-tab:hover { color: #3d4144; }
+.pub-tab[aria-pressed="true"] { border-bottom-color: #2f7d95; color: #1f6478; }
+
+.pub { display: flex; flex-wrap: wrap; gap: 14px 24px; padding: 20px 0; border-top: 1px solid #e3e6e8; }
+h2 + .pub { padding-top: 4px; border-top: 0; }
+.pub__image {
+  flex: none; box-sizing: border-box; width: 176px; height: 116px; padding: 4px;
+  border: 1px solid #e3e6e8; border-radius: 4px; object-fit: contain;
+}
+.pub__body { flex: 1 1 280px; min-width: 0; }
+.page__content .pub__title { margin: 0 0 4px; font-size: 20px; line-height: 1.35; }
+.pub__authors, .pub__venue { font-size: 16px; line-height: 1.45; }
+.pub__venue { color: #5f666b; }
+.pub__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.pub__links .btn { margin: 0; }
+
+/* Tools */
+.tool { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; max-width: 770px; padding: 24px 0; border-top: 1px solid #e3e6e8; }
+.tool:first-of-type { padding-top: 8px; border-top: 0; }
+.tool__logo { flex: 0 1 260px; min-width: 0; }
+.tool__logo img { display: block; width: 100%; height: auto; }
+.tool__logo--named { display: flex; align-items: center; gap: 12px; color: #16243b; font-size: 27px; font-weight: bold; line-height: 1.1; }
+.tool__logo--named img { flex: none; width: 46px; }
+.tool__body { flex: 1 1 320px; min-width: 0; }
+.page__content .tool__body p { margin: 0 0 14px; font-size: 18px; line-height: 1.5; }
+.page__content .tool__body p:last-child { margin: 0; }
+.tool__body .btn { margin: 0; }
+
+/* Students */
+.students-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px 32px; }
+.student-card { display: flex; align-items: center; gap: 18px; }
+.student-card img { flex: none; width: 100px; height: 120px; border-radius: 4px; object-fit: cover; }
+.student-info { display: flex; flex-direction: column; min-width: 0; }

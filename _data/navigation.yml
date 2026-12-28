@@ -3,6 +3,8 @@ main:
     url: /
   - title: "Publications"
     url: /publications/
+  - title: "Tools"
+    url: /tools/
   - title: "Students"
     url: /students/
   #- title: "Categories"

@@ -8,54 +8,21 @@ header:
   show_title: false
 ---
 
-<style>
-.students-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  justify-content: start;
-}
-
-.student-card {
-  flex: 1 1 45%;
-  max-width: 45%;
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-}
-
-.student-card img {
-  width: 100px;
-  height: 120px;
-  object-fit: cover;
-  /* border-radius: 50%; */
-}
-
-.student-info {
-  display: flex;
-  flex-direction: column;
-}
-</style>
-
 ## Current Students
 
 <div class="students-grid">
 
 <div class="student-card">
-  <img src="/assets/images/students/aklaq.jpg" alt="Akhlaq Rifat Rahman
-">
+  <img src="/assets/images/students/aklaq.jpg" alt="Akhlaq Rifat Rahman">
   <div class="student-info">
-    <a href="https://www.linkedin.com/in/md-akhlaq-rifat-rahman-8860b9132/"><strong>Akhlaq Rifat Rahman
-</strong></a>
+    <a href="https://www.linkedin.com/in/md-akhlaq-rifat-rahman-8860b9132/"><strong>Akhlaq Rifat Rahman</strong></a>
     <span>MSc. Student (co-advisor)</span>
   </div>
 </div>
 
 </div>
 
----
-
-## Alumni 
+## Alumni
 
 <div class="students-grid">
 

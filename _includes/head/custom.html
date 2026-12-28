@@ -1,0 +1,7 @@
+<!-- Site-specific styles, loaded after the theme's main.css -->
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+<style>
+  /* Underline the current page in the top navigation */
+  .greedy-nav .visible-links a[href="{{ page.url | relative_url }}"] { color: #3d4144; font-weight: bold; }
+  .greedy-nav .visible-links a[href="{{ page.url | relative_url }}"]:before { background: #2f7d95; height: 2px; transform: none; }
+</style>

@@ -5,11 +5,6 @@ layout: single
 author_profile: true
 classes: wide
 
-toc: true
-toc_label: "List of Publications"
-toc_icon: "file-medical-alt"
-toc_sticky: false
-
 share: false
 
 feature_row-plc-gpt:
@@ -166,7 +161,7 @@ feature_row-sec2:
     alt: "placeholder image 2"
     title: "Brezinski, K., Gorczyca, B."
     excerpt: 'November 2018. Chemosphere 217. DOI: 10.1016/j.chemosphere.2018.10.028'
-    url: /assets/Documents/Brezinski&Gorczyca-review.pdf
+    url: /assets/Documents/Brezinki&Gorczyca-review.pdf
     btn_label: "Full-Text"
     btn_class: "btn--success"
     url2: "https://youtu.be/5KEZBtSHoYE?si=zx-_VuQ5X1q04lSQ"
@@ -264,59 +259,67 @@ feature_row-covid:
 For a full list of my publications in conferences and periodicals, please visit my [<b>ResearchGate</b>](https://www.researchgate.net/profile/Kenneth-Brezinski/research).
 {: .notice--info}
 
-## Deep Learning and Complexity Analysis
+<div class="pub-tabs" role="group" aria-label="Filter publications by topic" hidden>
+<button type="button" class="pub-tab" data-topic="all" aria-pressed="true">All</button>
+<button type="button" class="pub-tab" data-topic="deep-learning-and-complexity-analysis" aria-pressed="false">Deep Learning and Complexity Analysis</button>
+<button type="button" class="pub-tab" data-topic="malware-classification" aria-pressed="false">Malware Classification</button>
+<button type="button" class="pub-tab" data-topic="environmental-engineering" aria-pressed="false">Environmental Engineering</button>
+<button type="button" class="pub-tab" data-topic="combinatorial-optimization" aria-pressed="false">Combinatorial Optimization</button>
+<button type="button" class="pub-tab" data-topic="other" aria-pressed="false">Other</button>
+</div>
 
-### A Multi-Agent Framework for Automatic PLC Code Generation in Rockwell Studio 5000
-{% include feature_row id="feature_row-plc-gpt" type="left" %}
-### Logistic Dropout: A Soft Dropout Mechanism via the Logistic Map
-{% include feature_row id="feature_row-logistic-dropout" type="left" %}
-### Harnessing Deterministic Chaos for Adaptive Gradient Optimization
-{% include feature_row id="feature_row-chaos-gradients" type="left" %}
-### Incorporating Topological Complexity into a Multilayer Perceptron
-{% include feature_row id="feature_row-complex" type="left" %}
-### Complexity-Based Lambda Layer for Time Series Prediction
-{% include feature_row id="feature_row-rnn" type="left" %}
+<section class="pub-group" data-topic="deep-learning-and-complexity-analysis">
+<h2 id="deep-learning-and-complexity-analysis">Deep Learning and Complexity Analysis</h2>
+{% include publication.html id="feature_row-plc-gpt" title="A Multi-Agent Framework for Automatic PLC Code Generation in Rockwell Studio 5000" %}
+{% include publication.html id="feature_row-logistic-dropout" title="Logistic Dropout: A Soft Dropout Mechanism via the Logistic Map" %}
+{% include publication.html id="feature_row-chaos-gradients" title="Harnessing Deterministic Chaos for Adaptive Gradient Optimization" %}
+{% include publication.html id="feature_row-complex" title="Incorporating Topological Complexity into a Multilayer Perceptron" %}
+{% include publication.html id="feature_row-rnn" title="Complexity-Based Lambda Layer for Time Series Prediction" %}
+</section>
 
-## Malware Classification
+<section class="pub-group" data-topic="malware-classification">
+<h2 id="malware-classification">Malware Classification</h2>
+{% include publication.html id="feature_row-ensemble" title="Graph-Ensemble Methods for Generating Malware Behavioral Signature" %}
+{% include publication.html id="feature_row-phd-thesis" title="Complexity-Based Graph Attention Network for Metamorphic Malware Detection" %}
+{% include publication.html id="feature_row-malware-gnn" title="Graph-Oriented Modelling of Process Event Activity" %}
+{% include publication.html id="feature_row-review-2" title="Metamorphic Malware and Obfuscation-A Survey of Techniques, Variants and Generation Kits" %}
+{% include publication.html id="feature_row-trans" title="Transformers - Malware in Disguise" %}
+{% include publication.html id="feature_row-review" title="Sandy Toolbox: A Framework for Dynamic Malware Analysis and Model Development" %}
+{% include publication.html id="feature_row-cnn" title="Complexity-Based Convolutional Neural Network for Malware Classification" %}
+</section>
 
-### Graph-Ensemble Methods for Generating Malware Behavioral Signature
-{% include feature_row id="feature_row-ensemble" type="left" %}
-### Complexity-Based Graph Attention Network for Metamorphic Malware Detection
-{% include feature_row id="feature_row-phd-thesis" type="left" %}
-### Graph-Oriented Modelling of Process Event Activity
-{% include feature_row id="feature_row-malware-gnn" type="left" %}
-### Metamorphic Malware and Obfuscation-A Survey of Techniques, Variants and Generation Kits
-{% include feature_row id="feature_row-review-2" type="left" %}
-### Transformers - Malware in Disguise
-{% include feature_row id="feature_row-trans" type="left" %}
-### Sandy Toolbox: A Framework for Dynamic Malware Analysis and Model Development
-{% include feature_row id="feature_row-review" type="left" %}
-### Complexity-Based Convolutional Neural Network for Malware Classification
-{% include feature_row id="feature_row-cnn" type="left" %}
+<section class="pub-group" data-topic="environmental-engineering">
+<h2 id="environmental-engineering">Environmental Engineering</h2>
+{% include publication.html id="feature_row-sec1" title="Multi-spectral characterization of natural organic matter (NOM) from Manitoba surface waters using high performance size exclusion chromatography (HPSEC)" %}
+{% include publication.html id="feature_row-sec2" title="An overview of the uses of high performance size exclusion chromatography (HPSEC) in the characterization of natural organic matter (NOM) in potable water, and ion-exchange applications" %}
+{% include publication.html id="feature_row-ozonation" title="Ozonation of natural organic matter and aquatic humic substances: the effects of ozone on the structural characteristics and subsequent trihalomethane formation potential" %}
+{% include publication.html id="feature_row-rainy-river" title="Ion-Exchange for Trihalomethane control in potable water treatment – A municipal water treatment case study in Rainy River, Ontario, Canada" %}
+{% include publication.html id="feature_row-lead" title="Effect of total organic carbon and aquatic humic substances on the occurrence of lead at the tap" %}
+</section>
 
-## Environmental Engineering
+<section class="pub-group" data-topic="combinatorial-optimization">
+<h2 id="combinatorial-optimization">Combinatorial Optimization</h2>
+{% include publication.html id="feature_row-tribe" title="An Adaptive Tribal Topology for Particle Swarm Optimization" %}
+{% include publication.html id="feature_row-tsp" title="Population Based Equilibrium in Hybrid SA/PSO for Combinatorial Optimization" %}
+{% include publication.html id="feature_row-hybrid" title="Cognitive Hybrid PSO/SA Combinatorial Optimization" %}
+</section>
 
-### Multi-spectral characterization of natural organic matter (NOM) from Manitoba surface waters using high performance size exclusion chromatography (HPSEC)
-{% include feature_row id="feature_row-sec1" type="left" %}
-### An overview of the uses of high performance size exclusion chromatography (HPSEC) in the characterization of natural organic matter (NOM) in potable water, and ion-exchange applications
-{% include feature_row id="feature_row-sec2" type="left" %}
-### Ozonation of natural organic matter and aquatic humic substances: the effects of ozone on the structural characteristics and subsequent trihalomethane formation potential
-{% include feature_row id="feature_row-ozonation" type="left" %}
-### Ion-Exchange for Trihalomethane control in potable water treatment – A municipal water treatment case study in Rainy River, Ontario, Canada
-{% include feature_row id="feature_row-rainy-river" type="left" %}
-### Effect of total organic carbon and aquatic humic substances on the occurrence of lead at the tap
-{% include feature_row id="feature_row-lead" type="left" %}
+<section class="pub-group" data-topic="other">
+<h2 id="other">Other</h2>
+{% include publication.html id="feature_row-covid" title="Classifying SARS-CoV-2 and Common Co-infections from Genome Assemblies" %}
+</section>
 
-## Combinatorial Optimization
-
-### An Adaptive Tribal Topology for Particle Swarm Optimization
-{% include feature_row id="feature_row-tribe" type="left" %}
-### Population Based Equilibrium in Hybrid SA/PSO for Combinatorial Optimization
-{% include feature_row id="feature_row-tsp" type="left" %}
-### Cognitive Hybrid PSO/SA Combinatorial Optimization
-{% include feature_row id="feature_row-hybrid" type="left" %}
-
-## Other
-
-### Classifying SARS-CoV-2 and Common Co-infections from Genome Assemblies
-{% include feature_row id="feature_row-covid" type="left" %}
+<script>
+  (function () {
+    var tabs = document.querySelectorAll('.pub-tab');
+    var groups = document.querySelectorAll('.pub-group');
+    document.querySelector('.pub-tabs').hidden = false;
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var topic = tab.dataset.topic;
+        tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t === tab)); });
+        groups.forEach(function (g) { g.hidden = topic !== 'all' && g.dataset.topic !== topic; });
+      });
+    });
+  })();
+</script>
