@@ -11,7 +11,7 @@ feature_row-plc-gpt:
   - image_path: /assets/images/plc-gpt.png
     alt: "placeholder image 2"
     title: "Brezinski, K."
-    excerpt: 'Journal of Engineering Applications of Artificial Intelligence; under consideration'
+    excerpt: 'January 2026. Preprint. DOI: 10.13140/RG.2.2.24569.33121'
     url: "https://www.researchgate.net/publication/400072858_A_Multi-Agent_Framework_for_Automatic_PLC_Code_Generation_in_Rockwell_Studio_5000"
     btn_label: "Full-Text"
     btn_class: "btn--success"

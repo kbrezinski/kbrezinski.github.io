@@ -69,7 +69,10 @@ author:
   name   : "Kenneth Brezinski"
   avatar : "/assets/images/Brezinski, Kenneth,Photo ID.png"
   bio    : |
-    <div class="author__contact author__contact--email"><i class="far fa-fw fa-envelope" aria-hidden="true"></i> <span>brezinkk[at]umanitoba.ca</span></div>
+    <div class="author__contacts">
+    <div class="author__contact"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span>Vancouver, BC</span></div>
+    <div class="author__contact"><i class="far fa-fw fa-envelope" aria-hidden="true"></i> <span>brezinkk[at]umanitoba.ca</span></div>
+    </div>
 
     <div class="author__roles">
     <p>⚡ <strong>Electrical Engineer</strong><br>@ WSP</p>
@@ -80,12 +83,10 @@ author:
     <div class="author__label">Resumes</div>
 
     <div class="author__resumes">
-    <a href="/assets/Documents/KBrezinski-CV-academic.pdf" class="btn btn--info" target="_blank" rel="noopener noreferrer">🎓 Academic CV</a>
-    <a href="/assets/Documents/KBrezinski-CV-controls.pdf" class="btn btn--primary" target="_blank" rel="noopener noreferrer">💻 Controls Resume</a>
-    <a href="/assets/Documents/KBrezinski-CV-env.pdf" class="btn btn--success" target="_blank" rel="noopener noreferrer">🌱 Environmental Resume</a>
+    <a href="/assets/Documents/KBrezinski-CV-academic.pdf" class="btn" target="_blank" rel="noopener noreferrer">Academic CV</a>
+    <a href="/assets/Documents/KBrezinski-CV-controls.pdf" class="btn" target="_blank" rel="noopener noreferrer">Controls Resume</a>
+    <a href="/assets/Documents/KBrezinski-CV-env.pdf" class="btn" target="_blank" rel="noopener noreferrer">Environmental Resume</a>
     </div>
-
-    <div class="author__contact author__contact--location"><i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span>Vancouver, BC</span></div>
   links:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
