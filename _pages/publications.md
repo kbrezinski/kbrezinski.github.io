@@ -256,7 +256,7 @@ feature_row-covid:
     #btn_class2: "btn--danger"
 ---
 
-For a full list of my publications in conferences and periodicals, please visit my [<b>ResearchGate</b>](https://www.researchgate.net/profile/Kenneth-Brezinski/research).
+For a full list of my publications and preprints, please visit my [<b>ResearchGate</b>](https://www.researchgate.net/profile/Kenneth-Brezinski/research).
 {: .notice--info}
 
 <div class="pub-tabs" role="group" aria-label="Filter publications by topic" hidden>
