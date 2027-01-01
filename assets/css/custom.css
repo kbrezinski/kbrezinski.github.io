@@ -126,6 +126,12 @@ html { scrollbar-gutter: stable; }
 .pub__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; } /* buttons line up along the bottom */
 .page__content .pub__links .btn { margin: 0; padding: 4px 12px; font-size: 13px; }
 
+/* Publications is wider than the other pages, so long titles take fewer lines */
+@media (min-width: 64em) {
+  body:has(.pub-group) :is(.masthead__inner-wrap, #main, .page__footer footer) { max-width: 1300px; }
+  .pub-group { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 /* Tools: two columns of cards when there is room */
 .tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 24px; margin-top: 1em; }
 .tool { display: flex; flex-direction: column; gap: 16px; padding: 24px 26px; border-radius: 14px; background: #eef5f7; }
