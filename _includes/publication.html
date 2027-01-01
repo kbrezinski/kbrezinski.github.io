@@ -3,7 +3,7 @@
   <img class="pub__image" src="{{ pub.image_path | relative_url }}" alt="Figure from {{ include.title | escape }}" loading="lazy">
   <div class="pub__body">
     <h3 class="pub__title">{{ include.title }}</h3>
-    <div class="pub__authors">{{ pub.title }}</div>
+    <div class="pub__authors">{{ pub.title | replace: "Brezinski, K.", "<strong>Brezinski, K.</strong>" }}</div>
     <div class="pub__venue">{{ pub.excerpt }}</div>
     <div class="pub__links">
       {% if pub.url %}<a href="{{ pub.url | relative_url }}" class="btn {{ pub.btn_class }}" target="_blank" rel="noopener noreferrer">{{ pub.btn_label }}</a>{% endif %}

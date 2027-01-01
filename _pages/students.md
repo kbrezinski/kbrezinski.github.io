@@ -13,11 +13,11 @@ header:
 <div class="students-grid">
 
 <div class="student-card">
-  <img src="/assets/images/students/aklaq.jpg" alt="Akhlaq Rifat Rahman">
-  <div class="student-info">
-    <a href="https://www.linkedin.com/in/md-akhlaq-rifat-rahman-8860b9132/"><strong>Akhlaq Rifat Rahman</strong></a>
-    <span>MSc. Student (co-advisor)</span>
-  </div>
+  <img class="student-card__photo" src="/assets/images/students/aklaq.jpg" alt="Akhlaq Rifat Rahman">
+  <strong class="student-card__name">Akhlaq Rifat Rahman</strong>
+  <span>MSc. Student (co-advisor)</span>
+  <span class="student-card__year">2026 - present</span>
+  <a href="https://www.linkedin.com/in/md-akhlaq-rifat-rahman-8860b9132/" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
 </div>
 
 </div>
@@ -27,27 +27,26 @@ header:
 <div class="students-grid">
 
 <div class="student-card">
-  <img src="/assets/images/students/sahej.jpeg" alt="Sahej Garg">
-  <div class="student-info">
-    <a href="https://www.linkedin.com/in/sahej-garg/"><strong>Sahej Garg</strong></a>
-    <span>MSc Summer Research Student</span>
-  </div>
+  <img class="student-card__photo" src="/assets/images/students/sahej.jpeg" alt="Sahej Garg">
+  <strong class="student-card__name">Sahej Garg</strong>
+  <span>MSc Summer Research Student</span>
+  <span class="student-card__year">2025</span>
+  <a href="https://www.linkedin.com/in/sahej-garg/" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
 </div>
 
 <div class="student-card">
-  <img src="/assets/images/students/michael.jpeg" alt="Michael Guevarra">
-  <div class="student-info">
-    <a href="https://www.linkedin.com/in/michael-guevarra/"><strong>Michael Guevarra</strong></a>
-    <span>Summer Research Student</span>
-  </div>
+  <div class="student-card__photo" aria-hidden="true">GB</div>
+  <strong class="student-card__name">Gabriel Barnabé</strong>
+  <span>Summer Research Student</span>
+  <span class="student-card__year">2024</span>
 </div>
 
 <div class="student-card">
-  <img src="/assets/images/students/place.png" alt="Gabriel Barnabé">
-  <div class="student-info">
-    <strong>Gabriel Barnabé</strong>
-    <span>Summer Research Student</span>
-  </div>
+  <img class="student-card__photo" src="/assets/images/students/michael.jpeg" alt="Michael Guevarra">
+  <strong class="student-card__name">Michael Guevarra</strong>
+  <span>Summer Research Student</span>
+  <span class="student-card__year">2019</span>
+  <a href="https://www.linkedin.com/in/michael-guevarra/" target="_blank" rel="noopener noreferrer"><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
 </div>
 
 </div>

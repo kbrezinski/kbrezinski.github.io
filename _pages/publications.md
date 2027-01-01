@@ -261,15 +261,15 @@ For a full list of my publications in conferences and periodicals, please visit 
 
 <div class="pub-tabs" role="group" aria-label="Filter publications by topic" hidden>
 <button type="button" class="pub-tab" data-topic="all" aria-pressed="true">All</button>
-<button type="button" class="pub-tab" data-topic="deep-learning-and-complexity-analysis" aria-pressed="false">Deep Learning and Complexity Analysis</button>
-<button type="button" class="pub-tab" data-topic="malware-classification" aria-pressed="false">Malware Classification</button>
+<button type="button" class="pub-tab" data-topic="deep-learning" aria-pressed="false">Deep Learning</button>
+<button type="button" class="pub-tab" data-topic="malware" aria-pressed="false">Malware</button>
 <button type="button" class="pub-tab" data-topic="environmental-engineering" aria-pressed="false">Environmental Engineering</button>
 <button type="button" class="pub-tab" data-topic="combinatorial-optimization" aria-pressed="false">Combinatorial Optimization</button>
 <button type="button" class="pub-tab" data-topic="other" aria-pressed="false">Other</button>
 </div>
 
-<section class="pub-group" data-topic="deep-learning-and-complexity-analysis">
-<h2 id="deep-learning-and-complexity-analysis">Deep Learning and Complexity Analysis</h2>
+<section class="pub-group" data-topic="deep-learning">
+<h2 id="deep-learning">Deep Learning</h2>
 {% include publication.html id="feature_row-plc-gpt" title="A Multi-Agent Framework for Automatic PLC Code Generation in Rockwell Studio 5000" %}
 {% include publication.html id="feature_row-logistic-dropout" title="Logistic Dropout: A Soft Dropout Mechanism via the Logistic Map" %}
 {% include publication.html id="feature_row-chaos-gradients" title="Harnessing Deterministic Chaos for Adaptive Gradient Optimization" %}
@@ -277,8 +277,8 @@ For a full list of my publications in conferences and periodicals, please visit 
 {% include publication.html id="feature_row-rnn" title="Complexity-Based Lambda Layer for Time Series Prediction" %}
 </section>
 
-<section class="pub-group" data-topic="malware-classification">
-<h2 id="malware-classification">Malware Classification</h2>
+<section class="pub-group" data-topic="malware">
+<h2 id="malware">Malware</h2>
 {% include publication.html id="feature_row-ensemble" title="Graph-Ensemble Methods for Generating Malware Behavioral Signature" %}
 {% include publication.html id="feature_row-phd-thesis" title="Complexity-Based Graph Attention Network for Metamorphic Malware Detection" %}
 {% include publication.html id="feature_row-malware-gnn" title="Graph-Oriented Modelling of Process Event Activity" %}
@@ -315,6 +315,11 @@ For a full list of my publications in conferences and periodicals, please visit 
     var groups = document.querySelectorAll('.pub-group');
     document.querySelector('.pub-tabs').hidden = false;
     tabs.forEach(function (tab) {
+      var scope = tab.dataset.topic === 'all' ? '' : '.pub-group[data-topic="' + tab.dataset.topic + '"] ';
+      var count = document.createElement('span');
+      count.className = 'pub-tab__count';
+      count.textContent = ' (' + document.querySelectorAll(scope + '.pub').length + ')';
+      tab.appendChild(count);
       tab.addEventListener('click', function () {
         var topic = tab.dataset.topic;
         tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t === tab)); });

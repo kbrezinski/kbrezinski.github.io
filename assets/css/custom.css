@@ -110,36 +110,42 @@ html { scrollbar-gutter: stable; }
   min-height: 44px; margin-bottom: -1px; padding: 0; border: 0; border-bottom: 3px solid transparent;
   background: none; color: #5f666b; font: inherit; font-size: 15px; cursor: pointer;
 }
+.pub-tab__count { font-size: 13px; }
 .pub-tab:hover { color: #3d4144; }
 .pub-tab[aria-pressed="true"] { border-bottom-color: #2f7d95; color: #1f6478; }
 
-.pub { display: flex; flex-wrap: wrap; gap: 14px 24px; padding: 20px 0; border-top: 1px solid #e3e6e8; }
-h2 + .pub { padding-top: 4px; border-top: 0; }
-.pub__image {
-  flex: none; box-sizing: border-box; width: 176px; height: 116px; padding: 4px;
-  border: 1px solid #e3e6e8; border-radius: 4px; object-fit: contain;
-}
-.pub__body { flex: 1 1 280px; min-width: 0; }
-.page__content .pub__title { margin: 0 0 4px; font-size: 18px; line-height: 1.35; }
-.pub__authors, .pub__venue { font-size: 15px; line-height: 1.45; }
-.pub__venue { color: #5f666b; }
-.pub__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-.pub__links .btn { margin: 0; }
+.pub-group { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 18px; }
+.pub-group h2 { grid-column: 1 / -1; margin-bottom: -4px; }
+.pub { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #dfeaee; border-radius: 14px; background: #eef5f7; }
+.pub__image { display: block; box-sizing: border-box; width: 100%; height: 150px; padding: 10px; background: #fff; object-fit: contain; }
+.pub__body { display: flex; flex: 1; flex-direction: column; padding: 12px 16px 14px; }
+.page__content .pub__title { margin: 0; font-size: 16px; line-height: 1.3; }
+.pub__authors { margin-top: 3px; color: #1f6478; font-size: 13px; letter-spacing: 0.01em; line-height: 1.4; } /* same look as .job__org */
+.pub__authors strong { font-weight: 700; }
+.pub__venue { margin-top: 4px; font-size: 14px; line-height: 1.4; }
+.pub__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 10px; } /* buttons line up along the bottom */
+.page__content .pub__links .btn { margin: 0; padding: 4px 12px; font-size: 13px; }
 
-/* Tools */
-.tool { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; max-width: 770px; padding: 24px 0; border-top: 1px solid #e3e6e8; }
-.tool:first-of-type { padding-top: 8px; border-top: 0; }
-.tool__logo { flex: 0 1 260px; min-width: 0; }
+/* Tools: two columns of cards when there is room */
+.tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); gap: 24px; margin-top: 1em; }
+.tool { display: flex; flex-direction: column; gap: 16px; padding: 24px 26px; border-radius: 14px; background: #eef5f7; }
+.tool__logo { display: flex; align-items: center; width: 250px; max-width: 100%; height: 46px; }
 .tool__logo img { display: block; width: 100%; height: auto; }
-.tool__logo--named { display: flex; align-items: center; gap: 12px; color: #16243b; font-size: 24px; font-weight: bold; line-height: 1.1; }
-.tool__logo--named img { flex: none; width: 46px; }
-.tool__body { flex: 1 1 320px; min-width: 0; }
-.page__content .tool__body p { margin: 0 0 12px; font-size: 16px; line-height: 1.5; }
-.page__content .tool__body p:last-child { margin: 0; }
-.tool__body .btn { margin: 0; }
+.tool__logo--named { gap: 12px; color: #16243b; font-size: 24px; font-weight: bold; line-height: 1.1; }
+.tool__logo--named img { flex: none; width: 42px; }
+.tool__body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.page__content .tool__body p { margin: 0; font-size: 16px; line-height: 1.5; }
+.tool__body .btn { margin: auto 0 0; }
+.page__content .tool__body p:not(:last-child) { margin-bottom: 16px; }
 
 /* Students */
-.students-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px 32px; }
-.student-card { display: flex; align-items: center; gap: 18px; }
-.student-card img { flex: none; width: 100px; height: 120px; border-radius: 4px; object-fit: cover; }
-.student-info { display: flex; flex-direction: column; min-width: 0; }
+.students-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 24px; }
+.student-card { display: flex; flex-direction: column; align-items: center; padding: 24px 18px 20px; border-radius: 14px; background: #eef5f7; font-size: 15px; line-height: 1.45; text-align: center; }
+.student-card__photo {
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box; width: 120px; height: 120px; margin-bottom: 14px;
+  border: 4px solid #fff; border-radius: 50%; background: #d5e4e9; color: #1f6478; font-size: 34px; font-weight: 600; object-fit: cover; object-position: center 20%;
+}
+.student-card__name { color: #1f2529; font-size: 18px; }
+.student-card__year { color: #5f666b; }
+.student-card a { margin-top: 8px; color: #1f6478; text-decoration: none; }
+.student-card a:hover { text-decoration: underline; }

@@ -7,6 +7,8 @@ classes: wide
 share: false
 ---
 
+<div class="tools-grid">
+
 <div class="tool">
   <a class="tool__logo" href="https://github.com/kbrezinski/metropolis-core" target="_blank" rel="noopener noreferrer"><img src="/assets/images/tools/metropolis-core-light.svg" alt="Metropolis Core"></a>
   <div class="tool__body">
@@ -36,4 +38,6 @@ share: false
   <div class="tool__body">
     <p>CAD drafting and QA/QC tool for AutoCAD 2027: drafts and comments on working copies of drawings, checks them against versioned CAD standards, and keeps review comments on separate layers</p>
   </div>
+</div>
+
 </div>
